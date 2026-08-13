@@ -1,0 +1,21 @@
+===================================================
+CASCADING ERROR & PRECISION TRADE-OFF REPORT
+(Validated per Q1 Reviewer Standards)
+===================================================
+ROC-AUC:  0.8927
+PR-AUC:   0.8106  (Gold standard for imbalanced data)
+
+1. Baseline (Threshold = 0.5):
+   - Precision: 0.7399
+   - Recall:    0.7950
+
+2. Optimized (Threshold = 0.1756):
+   - Precision: 0.5426  (Trade-off: -0.1973)
+   - Recall:    0.9503
+
+Quality Gate: Recall >= 0.95 AND Precision >= 0.35 -> PASSED
+
+Conclusion: Lowering threshold from 0.5 to 0.1756 retains
+95.0% of risk signals, accepting precision drop to minimize
+False Negatives. Precision floor 0.35 ensures Phase 1 is not
+overwhelmed by noise (Cascading Error mitigation).

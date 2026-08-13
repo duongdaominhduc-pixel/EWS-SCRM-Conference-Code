@@ -1,0 +1,45 @@
+=================================================================
+HUMAN-AI AGREEMENT VERIFICATION REPORT (COHEN'S KAPPA)
+Phase 0-04 Binary Filter Validation Set
+=================================================================
+
+Validation Set Size: 462 articles
+Human Labeled AT_RISK (1): 161
+Human Labeled NO_RISK (0): 301
+
+Confusion Matrix Reconstruction & Sklearn Kappa Calculation:
+-----------------------------------------------------------------
+Threshold = 0.1756
+  - True Positives (Machine=1, Human=1)  : 153
+  - False Positives (Machine=1, Human=0) : 129
+  - True Negatives (Machine=0, Human=0)  : 172
+  - False Negatives (Machine=0, Human=1) : 8
+  => COHEN'S KAPPA SCORE = 0.4441
+-----------------------------------------------------------------
+Threshold = 0.2000
+  - True Positives (Machine=1, Human=1)  : 148
+  - False Positives (Machine=1, Human=0) : 103
+  - True Negatives (Machine=0, Human=0)  : 198
+  - False Negatives (Machine=0, Human=1) : 13
+  => COHEN'S KAPPA SCORE = 0.5107
+-----------------------------------------------------------------
+Threshold = 0.3000
+  - True Positives (Machine=1, Human=1)  : 138
+  - False Positives (Machine=1, Human=0) : 70
+  - True Negatives (Machine=0, Human=0)  : 231
+  - False Negatives (Machine=0, Human=1) : 23
+  => COHEN'S KAPPA SCORE = 0.5849
+-----------------------------------------------------------------
+Threshold = 0.5000
+  - True Positives (Machine=1, Human=1)  : 128
+  - False Positives (Machine=1, Human=0) : 45
+  - True Negatives (Machine=0, Human=0)  : 256
+  - False Negatives (Machine=0, Human=1) : 33
+  => COHEN'S KAPPA SCORE = 0.6345
+-----------------------------------------------------------------
+
+Conclusion for Scientific Reporting:
+At the natural classification threshold (0.5000), Cohen's Kappa is ~0.635, 
+indicating Substantial Human-AI Agreement.
+At the recall-maximized threshold (0.1756), Kappa drops to ~0.444 
+due to the intentional increase in False Positives (Conservative EWS strategy).
